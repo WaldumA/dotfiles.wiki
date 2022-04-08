@@ -15,9 +15,17 @@ Line under # Start polybar, change the path to valid polybar launch script.
 
 Add all files to .config/polybar. Rename files according to config file. Inn addition a NerdFont have to be present on the computer for symbols to appear correctly. 
 
+Add the spotify scripts to you polybar installation folder. 
+
 ## VIM
 
+Move .vimrc to $HOME/.vimrc. In order to make plugins work clone: https://github.com/VundleVim/Vundle.vim, then type :PluginInstall in vim. You will have to compile YCM in order to get auto-completion in python. Follow instructions: https://github.com/ycm-core/YouCompleteMe. 
+
+Add: `let g:ycm_global_ycm_extra_conf = /PATH/TO/.ycm_extra_conf.py` in order to remove the question of which config file to use very time you start vim. 
+
 ## NVIM
+
+
 
 ## Terminator
 

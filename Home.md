@@ -25,7 +25,9 @@ Add: `let g:ycm_global_ycm_extra_conf = /PATH/TO/.ycm_extra_conf.py` in order to
 
 ## NVIM
 
+Place init.vim in $HOME/.config/nvim/init.vim. In order to make plugins work follow instructions in: https://github.com/junegunn/vim-plug, then type :PlugInstall in nvim. 
 
+Set opp coc-server for c++ auto-completion:
 
 ## Terminator
 

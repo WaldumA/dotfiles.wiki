@@ -29,6 +29,18 @@ Place init.vim in $HOME/.config/nvim/init.vim. In order to make plugins work fol
 
 Set opp coc-server for c++ auto-completion:
 
+You may have to install a newer version of nodejs.
+
+`sudo apt update`
+
+`curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -`
+
+`sudo apt install -y nodejs`
+
+Then follow this guide: https://jdhao.github.io/2020/11/29/neovim_cpp_dev_setup/ , in Ubuntu 20.04 there are official packages for clang, llvm and ccls so you probably don't have to build them from source. 
+
+This should allow for auto completion of c++ standard library. In order for clang to be able to find other libraries it needs to be told where they are located. The easiest approach is to put a .ccls file at the root directory of the project, and put paths here. 
+
 ## Terminator
 
 Place in .config/terminator. Changes the default terminator colorscheme to the Nord theme. 
